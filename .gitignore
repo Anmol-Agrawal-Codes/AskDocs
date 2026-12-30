@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
+*.env
+
+# Study notes may contain private information
+*.[pP][dD][fF]

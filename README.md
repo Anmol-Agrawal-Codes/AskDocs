@@ -44,6 +44,19 @@ backend uses `liquid/lfm-3-1.7b:free`; availability and rate limits may change.
 Set the API key as an environment variable, not in source control. Restart the
 server after changing it.
 
+## GitHub Pages frontend
+
+The Pages workflow publishes only the `frontend/` folder. In the GitHub
+repository, select **Settings > Pages > Build and deployment > GitHub Actions**,
+then run the workflow or push frontend changes to `main`. For the AskDocs
+repository the expected site is `https://anmol-agrawal-codes.github.io/AskDocs/`;
+confirm the URL in GitHub after deployment.
+
+GitHub Pages does not run the Python backend, so PDF uploads, search, and
+answers will not work there yet. Once the OCI backend is ready, configure the
+frontend to use its HTTPS address and allow the GitHub Pages origin in the
+backend's CORS settings. Do not put the OpenRouter API key in frontend files.
+
 ## API
 
 - `GET /health` returns `{"status": "ok"}`.
